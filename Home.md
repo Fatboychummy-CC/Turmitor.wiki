@@ -2,15 +2,6 @@ Welcome to the Turmitor Wiki! Everything that you need to know about Turmitor is
 here, including the client and server documentation, as well as how to set up
 your own Turmitor.
 
-## Table of Contents
-
-- [Client Documentation](Client.md)
-- [Server Documentation](Server.md)
-- [Setting Up Your Turmitor](Setup.md)
-- [Changing the Font](Font.md)
-- [Troubleshooting](Troubleshooting.md)
-- [FAQ](FAQ.md)
-
 ## What is Turmitor?
 
 Turmitor is a monitor-like structure of turtles that allow you to draw 
@@ -19,6 +10,16 @@ create in a survival world, but if you manage to do it, it'll definitely be
 something to brag about.
 
 ![Turmitor displaying a hello world message](images/home_helloworld.png)
+
+## Table of Contents
+
+- [Client Documentation](Client.md)
+- [Server Documentation](Server.md)
+- [Setting Up Your Turmitor](Setup.md)
+- [Changing Block Requirements](BlockRequirements.md)
+- [Changing the Font](Font.md)
+- [Troubleshooting](Troubleshooting.md)
+- [FAQ](FAQ.md)
 
 ## How does it work?
 
@@ -37,6 +38,12 @@ and the [Client Documentation](Client.md).
 
 Setting up a Turmitor is a bit of a process, but it's not too difficult. Check
 out the [Setting Up Your Turmitor](Setup.md) page for a step-by-step guide.
+
+## How do I change the block requirements?
+
+By default, Turmitor expects the 16 colors of concrete to be available for the
+turtles to use. You can change these however you wish. Check out the
+[Changing Block Requirements](BlockRequirements.md) page for more information.
 
 ## How do I change the font?
 
