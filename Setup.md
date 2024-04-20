@@ -274,8 +274,6 @@ Turmitor.
 
 For a really basic example of this, see below:
 
-FIXME: The turmitor server library does not yet exist.
-
 ```lua
 -- Import the server library
 local turmitor = require("turmitor_server")
