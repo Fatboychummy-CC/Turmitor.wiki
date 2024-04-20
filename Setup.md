@@ -75,7 +75,8 @@ Place your array of modems flat in a rectangle. Pretty self explanatory.
 
 Directly on top of each modem, place a turtle. The turtle's facing does not
 matter, they will sort themselves out. Do not worry about putting concrete into
-the turtles yet either, that will be completed in a future step.
+the turtles manually, as that will be completed by the turtles themselves 
+(unless you really want to pre-fill them, or use the command method mentioned).
 
 <details><summary>Placement Example</summary>
 
@@ -116,7 +117,7 @@ the andesite and diorite, the turtles will be able to orient themselves. Once
 the setup is complete, these blocks can be removed, though they will need to be
 replaced if you wish to resize the Turmitor.
 
-<details><summary>Polished Andesite placed along the "top"</summary>
+<details><summary>Polished Andesite placed along the "top" and Polished Diorite along the "left"</summary>
 
 ![Top Indicator](images/horizontal_setup/4_up.png)
 
@@ -173,7 +174,8 @@ Place your array of modems in a vertical plane. Pretty self explanatory.
 
 Directly in front of each modem, place a turtle. The turtle's facing does not
 matter, they will sort themselves out. Do not worry about putting concrete into
-the turtles yet either, that will be completed in a future step.
+the turtles manually, as that will be completed by the turtles themselves 
+(unless you really want to pre-fill them, or use the command method mentioned).
 
 <details><summary>Placement Example</summary>
 
@@ -216,7 +218,21 @@ a disk drive (with a disk), and a computer to act as the controller.
 
 </details>
 
-**5. Run the setup**
+**5. Chests**
+
+> [!NOTE]
+> This step can be skipped if you pre-filled the turtles with concrete.
+
+Connect one or more chests to your wired network, and in them place all of your
+concrete.
+
+<details><summary>Chest Setup</summary>
+
+![Chest Setup](images/vertical_setup/5_chests.png)
+
+</details>
+
+**6. Run the setup**
 
 Run the setup program on the controller computer (`initialize.lua`), and follow
 the prompts. This will set up the Turmitor and get it ready to display messages.
@@ -231,6 +247,19 @@ if you have an array of 6x9 turtles, the bottom right turtle should be labelled
 
 In the event that there is an issue, you can just re-run the setup with the `-r`
 flag, and it will reset the turtles before re-running the setup.
+
+The turtles will turn to face the correct direction, then fill up with concrete
+(if they don't already have it), before finally placing black concrete in front
+of themselves.
+
+When prompted, wait until all turtles have placed this black concrete block to
+continue.
+
+<details><summary>Setup Running</summary>
+
+![Setup Running](images/vertical_setup/6_setup.png)
+
+</details>
 
 ### Step 3: Running Turmitor
 
