@@ -36,6 +36,11 @@ items. In total, if we are counting from base resources, you would need:
 Because of the high cost of building a Turmitor, it is highly recommended to
 plan how large you want it to be before actually committing.
 
+> [!CAUTION]
+> The larger you build your Turmitor, the more it will lag. Unless you have
+> express permission, please avoid building large Turmitor arrays on public
+> servers.
+
 ### Step 2: Building the Turmitor
 
 Building the Turmitor is fairly forgiving. There are a few requirements, but
@@ -43,6 +48,10 @@ overall it is fairly simple. The Turmitor must be built in a 2D plane, on any
 axis.
 
 #### "Horizontal" Turmitors
+
+> [!WARNING]
+> Horizontal Turmitors are not currently implemented. However, this section will
+> remain for when they are implemented.
 
 Horizontal Turmitors are Turmitors that are built on the XZ plane. These are
 mainly meant for map-art, as they can be easily viewed from above.
@@ -68,6 +77,19 @@ the turtles yet either, that will be completed in a future step.
 ![Turtle Placement](images/horizontal_setup/2_turtles.png)
 
 </details>
+
+> [!TIP]
+> To place a turtle with a pickaxe using a command (i.e: `/fill` or `/setblock`),
+> you can use the following as the block:
+> ```
+> computercraft:turtle_advanced{RightUpgrade:"minecraft:diamond_pickaxe"}
+> ```
+>
+> And if you want to place a turtle with a pickaxe and all concrete pre-filled,
+> you can use the following:
+> ```
+> computercraft:turtle_advanced{Items: [{Slot: 0b, id: "minecraft:white_concrete", Count: 1b}, {Slot: 1b, id: "minecraft:light_gray_concrete", Count: 1b}, {Slot: 2b, id: "minecraft:gray_concrete", Count: 1b}, {Slot: 3b, id: "minecraft:black_concrete", Count: 1b}, {Slot: 4b, id: "minecraft:brown_concrete", Count: 1b}, {Slot: 5b, id: "minecraft:red_concrete", Count: 1b}, {Slot: 6b, id: "minecraft:orange_concrete", Count: 1b}, {Slot: 7b, id: "minecraft:yellow_concrete", Count: 1b}, {Slot: 8b, id: "minecraft:lime_concrete", Count: 1b}, {Slot: 9b, id: "minecraft:green_concrete", Count: 1b}, {Slot: 10b, id: "minecraft:cyan_concrete", Count: 1b}, {Slot: 11b, id: "minecraft:light_blue_concrete", Count: 1b}, {Slot: 12b, id: "minecraft:blue_concrete", Count: 1b}, {Slot: 13b, id: "minecraft:purple_concrete", Count: 1b}, {Slot: 14b, id: "minecraft:magenta_concrete", Count: 1b}, {Slot: 15b, id: "minecraft:pink_concrete", Count: 1b}], RightUpgrade: "minecraft:diamond_pickaxe"}
+> ```
 
 **3. Toggle the modems**
 
@@ -105,6 +127,11 @@ a disk drive (with a disk), and a computer to act as the controller.
 ![Controller Setup](images/horizontal_setup/5_controller.png)
 
 </details>
+
+> [!IMPORTANT]
+> Make sure you remember to toggle the modem on the disk drive as well!
+> Otherwise the turtles will not see the disk drive, and will not attempt to
+> boot from it.
 
 **6. Run the setup**
 
@@ -148,6 +175,19 @@ the turtles yet either, that will be completed in a future step.
 ![Turtle Placement](images/vertical_setup/2_turtles.png)
 
 </details>
+
+> [!TIP]
+> To place a turtle with a pickaxe using a command (i.e: `/fill` or `/setblock`),
+> you can use the following as the block:
+> ```
+> computercraft:turtle_advanced{RightUpgrade:"minecraft:diamond_pickaxe"}
+> ```
+>
+> And if you want to place a turtle with a pickaxe and all concrete pre-filled,
+> you can use the following:
+> ```
+> computercraft:turtle_advanced{Items: [{Slot: 0b, id: "minecraft:white_concrete", Count: 1b}, {Slot: 1b, id: "minecraft:light_gray_concrete", Count: 1b}, {Slot: 2b, id: "minecraft:gray_concrete", Count: 1b}, {Slot: 3b, id: "minecraft:black_concrete", Count: 1b}, {Slot: 4b, id: "minecraft:brown_concrete", Count: 1b}, {Slot: 5b, id: "minecraft:red_concrete", Count: 1b}, {Slot: 6b, id: "minecraft:orange_concrete", Count: 1b}, {Slot: 7b, id: "minecraft:yellow_concrete", Count: 1b}, {Slot: 8b, id: "minecraft:lime_concrete", Count: 1b}, {Slot: 9b, id: "minecraft:green_concrete", Count: 1b}, {Slot: 10b, id: "minecraft:cyan_concrete", Count: 1b}, {Slot: 11b, id: "minecraft:light_blue_concrete", Count: 1b}, {Slot: 12b, id: "minecraft:blue_concrete", Count: 1b}, {Slot: 13b, id: "minecraft:purple_concrete", Count: 1b}, {Slot: 14b, id: "minecraft:magenta_concrete", Count: 1b}, {Slot: 15b, id: "minecraft:pink_concrete", Count: 1b}], RightUpgrade: "minecraft:diamond_pickaxe"}
+> ```
 
 **3. Toggle the modems**
 
