@@ -54,6 +54,8 @@ axis.
 
 #### "Horizontal" Turmitors
 
+[Jump to Vertical Turmitors](#vertical-turmitors)
+
 > [!WARNING]
 > Horizontal Turmitors are not currently implemented. However, this section will
 > remain for when they are implemented.
@@ -156,6 +158,8 @@ In the event that there is an issue, you can just re-run the setup with the `-r`
 flag, and it will reset the turtles before re-running the setup.
 
 #### "Vertical" Turmitors
+
+[Jump to Horizontal Turmitors](#horizontal-turmitors)
 
 Vertical Turmitors are Turmitors that are built on the XY (or ZY) plane. Put
 simply, they go up. These are meant for wall displays and whatever else.
