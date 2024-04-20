@@ -15,7 +15,7 @@ something to brag about.
 
 - [Client Documentation](Client.md)
 - [Server Documentation](Server.md)
-- [Setting Up Your Turmitor](Setup.md)
+- [Setting Up Your Turmitor](Setup)
 - [Changing Block Requirements](BlockRequirements.md)
 - [Changing the Font](Font.md)
 - [Troubleshooting](Troubleshooting.md)
