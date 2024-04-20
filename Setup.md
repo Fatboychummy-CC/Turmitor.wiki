@@ -3,6 +3,11 @@
 Turmitor requires a fair amount of setup, and *a lot* of concrete (or other
 blocks). Follow the steps below to get Turmitor running on your world!
 
+> [!NOTE]
+> This may not be fully up-to-date, as Turmitor is still in development. If you
+> have any issues or notice anything missing, please let me know via an issue on
+> the GitHub repository.
+
 ### Step 1: Decide how large you want your Turmitor to be
 
 Turmitor can be fairly large, with a maximum CC terminal width of 51 (height is
