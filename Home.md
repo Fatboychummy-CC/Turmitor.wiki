@@ -15,6 +15,7 @@ something to brag about.
 
 - [Client Documentation](Client)
 - [Server Documentation](Server)
+- [Shared Documentation](Shared)
 - [Setting Up Your Turmitor](Setup)
 - [Changing Block Requirements](BlockRequirements)
 - [Changing the Font](Font)
@@ -31,8 +32,8 @@ and then waits for a message from the controller to tell it what to display. The
 turtles then use the colored blocks in their inventory to display what they are
 told to display.
 
-For a more detailed explanation, check out the [Server Documentation](Server)
-and the [Client Documentation](Client).
+For a more detailed explanation, check out the [Server Documentation](Server),
+[Client Documentation](Client), and [Shared Documentation](Shared) pages.
 
 ## How do I set it up?
 
