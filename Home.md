@@ -13,13 +13,13 @@ something to brag about.
 
 ## Table of Contents
 
-- [Client Documentation](Client.md)
-- [Server Documentation](Server.md)
+- [Client Documentation](Client)
+- [Server Documentation](Server)
 - [Setting Up Your Turmitor](Setup)
-- [Changing Block Requirements](BlockRequirements.md)
-- [Changing the Font](Font.md)
-- [Troubleshooting](Troubleshooting.md)
-- [FAQ](FAQ.md)
+- [Changing Block Requirements](BlockRequirements)
+- [Changing the Font](Font)
+- [Troubleshooting](Troubleshooting)
+- [FAQ](FAQ)
 
 ## How does it work?
 
@@ -31,34 +31,34 @@ and then waits for a message from the controller to tell it what to display. The
 turtles then use the colored blocks in their inventory to display what they are
 told to display.
 
-For a more detailed explanation, check out the [Server Documentation](Server.md)
-and the [Client Documentation](Client.md).
+For a more detailed explanation, check out the [Server Documentation](Server)
+and the [Client Documentation](Client).
 
 ## How do I set it up?
 
 Setting up a Turmitor is a bit of a process, but it's not too difficult. Check
-out the [Setting Up Your Turmitor](Setup.md) page for a step-by-step guide.
+out the [Setting Up Your Turmitor](Setup) page for a step-by-step guide.
 
 ## How do I change the block requirements?
 
 By default, Turmitor expects the 16 colors of concrete to be available for the
 turtles to use. You can change these however you wish. Check out the
-[Changing Block Requirements](BlockRequirements.md) page for more information.
+[Changing Block Requirements](BlockRequirements) page for more information.
 
 ## How do I change the font?
 
 The default font is ComputerCraft's own 6x9 font, but you can change it to any
-font you want (soon). Check out the [Changing the Font](Font.md) page for more
+font you want (soon). Check out the [Changing the Font](Font) page for more
 information.
 
 ## I'm having trouble with my Turmitor!
 
-Check out the [Troubleshooting](Troubleshooting.md) page for some common issues
+Check out the [Troubleshooting](Troubleshooting) page for some common issues
 and how to fix them.
 
 ## I have a question!
 
-Check out the [FAQ](FAQ.md) page for some frequently asked questions. If your
+Check out the [FAQ](FAQ) page for some frequently asked questions. If your
 question isn't there, feel free to ask in the discussion section of the GitHub
 repository.
 
