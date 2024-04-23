@@ -124,3 +124,11 @@ however, it is missing the following methods:
 - `restoreCursor` : No terminal exists "above" this object.
 - `getPosition` : No terminal exists "above" this object.
 - `reposition` : No terminal exists "above" this object.
+
+> [!NOTE]
+> The returned redirect object has its visibility set to `false` by default. You
+> must either call `redraw()` when you want to update the screen manually, or
+> call `setVisible(true)` to have it automatically update the screen.
+>
+> It is more efficient to redraw manually, but it is convenient to have it
+> automatically update the screen.
