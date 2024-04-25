@@ -44,7 +44,7 @@ out the [Setting Up Your Turmitor](Setup) page for a step-by-step guide.
 
 By default, Turmitor expects the 16 colors of concrete to be available for the
 turtles to use. You can change these however you wish. Check out the
-[Changing Block Requirements](BlockRequirements) page for more information.
+[Changing Block Requirements](Block-Requirements) page for more information.
 
 ## How do I change the font?
 

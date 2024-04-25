@@ -61,7 +61,8 @@ Read more about the font format in the [Font](Font) page.
 > [!WARNING]
 > In the future, I will release a breaking change to the font format which will
 > include character sizes, offsets, and the font itself in a single file. This
-> will allow for more custom fonts to be used.
+> will allow for more custom fonts to be used (and the font will thus be shared
+> between the client and server, hence it being  here).
 
 ## Other Libraries Used
 
