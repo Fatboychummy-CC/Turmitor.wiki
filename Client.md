@@ -10,16 +10,14 @@ the visuals requested by the server.
 ## Public Fields
 
 Here is a brief explanation of most of the public fields, as they are mostly
-self-explanatory. `position` requires a bit more explanation, and is covered in
-its own sub-section below.
+self-explanatory. `position` and `blocks_used` require a bit more explanation,
+and are covered in their own sub-section below.
 
 - `array_style`: The style of array the turtles are in, either `"horizontal"` or
   `"vertical"`.
 - `font`: The font the turtles are using to display characters, loaded from the
   disk drive. This is a 2-layer table that maps `[z][x]` to a boolean value,
   where `true` is foreground and `false` is background.
-- `blocks_used`: A key:value pair table that maps block_id:color pairs, so the
-  turtles know what blocks to use for what colors.
 - `color_map`: The positions within the turtle's inventory each color of block
   should be in.
 - `current_color`: The current color the turtle has placed (or nil, if none).
@@ -45,16 +43,30 @@ its own sub-section below.
   it just cannot place anything new (and as such will ignore placement orders,
   unless the order is specifically ONLY to pick up the block).
 
+### `blocks_used`
+
+```lua
+{
+  ["block_name"] = "color",
+  ...
+}
+```
+
+The `blocks_used` field is a table that contains the blocks the turtle will use
+to draw the screen. The key is the block name, and the value is the color of the
+block it should be placed as. This is used to determine what block to place when
+the server tells the turtle to draw a pixel.
+
 ### `position`
 
 ```lua
 {
-    x: number,
-    z: number,
-    char_x: number,
-    char_z: number,
-    inner_x: number,
-    inner_z: number
+  x: number,
+  z: number,
+  char_x: number,
+  char_z: number,
+  inner_x: number,
+  inner_z: number
 }
 ```
 

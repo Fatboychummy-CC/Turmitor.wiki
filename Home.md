@@ -17,7 +17,6 @@ something to brag about.
 - [Server Documentation](Server)
 - [Shared Documentation](Shared)
 - [Setting Up Your Turmitor](Setup)
-- [Changing Block Requirements](BlockRequirements)
 - [Changing the Font](Font)
 - [Troubleshooting](Troubleshooting)
 - [FAQ](FAQ)
@@ -39,12 +38,6 @@ For a more detailed explanation, check out the [Server Documentation](Server),
 
 Setting up a Turmitor is a bit of a process, but it's not too difficult. Check
 out the [Setting Up Your Turmitor](Setup) page for a step-by-step guide.
-
-## How do I change the block requirements?
-
-By default, Turmitor expects the 16 colors of concrete to be available for the
-turtles to use. You can change these however you wish. Check out the
-[Changing Block Requirements](Block-Requirements) page for more information.
 
 ## How do I change the font?
 
