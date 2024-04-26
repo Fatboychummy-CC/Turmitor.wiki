@@ -199,6 +199,9 @@ the turtles manually, as that will be completed by the turtles themselves
 > ```
 > computercraft:turtle_advanced{Items: [{Slot: 0b, id: "minecraft:white_concrete", Count: 1b}, {Slot: 1b, id: "minecraft:light_gray_concrete", Count: 1b}, {Slot: 2b, id: "minecraft:gray_concrete", Count: 1b}, {Slot: 3b, id: "minecraft:black_concrete", Count: 1b}, {Slot: 4b, id: "minecraft:brown_concrete", Count: 1b}, {Slot: 5b, id: "minecraft:red_concrete", Count: 1b}, {Slot: 6b, id: "minecraft:orange_concrete", Count: 1b}, {Slot: 7b, id: "minecraft:yellow_concrete", Count: 1b}, {Slot: 8b, id: "minecraft:lime_concrete", Count: 1b}, {Slot: 9b, id: "minecraft:green_concrete", Count: 1b}, {Slot: 10b, id: "minecraft:cyan_concrete", Count: 1b}, {Slot: 11b, id: "minecraft:light_blue_concrete", Count: 1b}, {Slot: 12b, id: "minecraft:blue_concrete", Count: 1b}, {Slot: 13b, id: "minecraft:purple_concrete", Count: 1b}, {Slot: 14b, id: "minecraft:magenta_concrete", Count: 1b}, {Slot: 15b, id: "minecraft:pink_concrete", Count: 1b}], RightUpgrade: "minecraft:diamond_pickaxe"}
 > ```
+>
+> Do note that the above item name is extremely long, so will not fit in your
+> chat window, you will need a command block or computer to run it.
 
 **3. Toggle the modems**
 
