@@ -132,3 +132,92 @@ however, it is missing the following methods:
 >
 > It is more efficient to redraw manually, but it is convenient to have it
 > automatically update the screen.
+
+## Developing for Turmitor
+
+If you are developing specifically for Turmitor, there are a few things that can
+help out a lot, or reduce lag.
+
+### A basic code setup for Turmitor
+
+```lua
+-- Update the package path so that we can find the libraries required.
+package.path = package.path .. ";lib/?.lua;lib/?/init.lua"
+
+-- Optional if you want verbose logging:
+-- local logging = require "logging"
+-- logging.set_level(logging.LOG_LEVEL.DEBUG)
+
+-- import the TurmitorServer library
+local TurmitorServer = require "turmitor_server"
+
+TurmitorServer.set_modem("bottom") -- or whatever side of the controller the modem is on
+
+-- Get the redirect object
+local turm = TurmitorServer.get_redirect()
+
+-- Use it however you wish!
+turm.setCursorPos(1, 1)
+turm.write("Hello world!")
+turm.redraw()
+```
+
+### 1. Automatic updating is resource intensive
+
+By default, Turmitor windows do not automatically update. This is because
+updating the screen is a very resource-intensive operation, especially if you
+are spamming many updates in a short period of time. **Especially** be careful
+with clearing the entire screen. This is the most resource-intensive operation,
+as it requires every turtle to "wake up" and change the block placed in front of
+them.
+
+Turmitor windows are double buffered, which means that it knows what the screen
+should look like, and what it currently looks like. When you call `redraw()`, it
+will only update the characters that have changed. This is much more efficient
+than clearing then redrawing the entire screen.
+
+To be clear, you *can* clear the screen and fully redraw everything efficiently
+if automatic updating is disabled and you call `redraw()` after you are done,
+but if automatic updating is enabled, it will first send the full clear command,
+then all of the seperate drawing commands one-by-one, which is very inefficient.
+The 'flickering' effect some programs get on monitors may be amplified by this.
+
+### 2. Log turtle errors
+
+If you are developing a program for Turmitor, it is a good idea to run
+`TurmitorServer.listen_for_errors()` in parallel with your main program. This
+will log any errors that the turtles send back to the controller computer, and
+can be very helpful in debugging.
+
+The server library does not automatically save logs, so you should wrap your
+program in a pcall and log the error if one occurs:
+
+```lua
+-- The above setup code, with logging required
+
+-- Run your program and listen for errors, pcalled so we can catch the error.
+local ok, err = pcall(function()
+  parallel.waitForAny(
+    your_main_function,
+    TurmitorServer.listen_for_errors
+  )
+end)
+
+-- Catch the error, log it, then dump the log to a file.
+if not ok then
+  logging.create_context("your_program_name").error(err)
+  logging.dump_log("log.txt")
+end
+```
+
+### 3. There *is* a (very basic, currently) "graphics mode"
+
+You can use the `TurmitorServer.set_pixel` and `TurmitorServer.set_pixels`
+methods to draw individual pixels or sprites on the screen. I know this is a
+very basic system currently, but I do plan on expanding it with a dedicated
+window-like object that does buffering and everything for you (as well as some
+more advanced drawing commands -- lines, shapes, sprites, subwindows, etc).
+
+> [!NOTE]
+> The graphics methods and the text methods do not have any awareness of
+> each-other. You can use them together, but they will overwrite each-other.
