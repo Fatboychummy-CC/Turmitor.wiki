@@ -78,13 +78,14 @@ and the position within that character the turtle is. The `x` and `z` values are
 For example, a turtle at position `x: 3, z: 3` would be the turtle representing
 the character at the very top left (0, 0), so the `char_x` and `char_z` values
 would be 0. However, within that character, the turtle is at position 3,3, so
-the `inner_x` and `inner_z` values would be 3.
+the `inner_x` and `inner_z` values would be 2.
 
 Similarly, a turtle at position `x: 11, y: 15` would be the turtle representing
 the character diagonal down and to the right of the top left character (since
 the characters are 6x9), so the `char_x` and `char_z` values would be 1, 1. To
-determine the `inner_x` and `inner_z` values, you just modulo the `x` and `z`
-values by the size of the characters. In this case, they would be 5, 6.
+determine the `inner_x` and `inner_z` values, you just subtract one then
+modulo the `x` and `z` values by the size of the characters. In this case, they
+would be 4, 5.
 
 The `char_x` and `char_z` values are later used to determine the channels used
 for controlling the turtle, see the [Shared Documentation](Shared) page for more
@@ -118,7 +119,7 @@ character in the font -- in this case, 50 and 46 (See the
 [Server Documentation](Server) page for more information on how the server
 calculates this). The turtle will then add its own `inner_x` and `inner_z`
 offset to this value to determine what pixel to draw. In this case, the turtle
-would draw the pixel at position 53,51 of the font.
+would draw the pixel at position 52,50 of the font.
 
 ## Public Methods
 
