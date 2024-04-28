@@ -56,10 +56,6 @@ axis.
 
 [Jump to Vertical Turmitors](#vertical-turmitors)
 
-> [!WARNING]
-> Horizontal Turmitors are not currently implemented. However, this section will
-> remain for when they are implemented.
-
 Horizontal Turmitors are Turmitors that are built on the XZ plane. These are
 mainly meant for map-art, as they can be easily viewed from above.
 
@@ -98,6 +94,9 @@ the turtles manually, as that will be completed by the turtles themselves
 > ```
 > computercraft:turtle_advanced{Items: [{Slot: 0b, id: "minecraft:white_concrete", Count: 1b}, {Slot: 1b, id: "minecraft:light_gray_concrete", Count: 1b}, {Slot: 2b, id: "minecraft:gray_concrete", Count: 1b}, {Slot: 3b, id: "minecraft:black_concrete", Count: 1b}, {Slot: 4b, id: "minecraft:brown_concrete", Count: 1b}, {Slot: 5b, id: "minecraft:red_concrete", Count: 1b}, {Slot: 6b, id: "minecraft:orange_concrete", Count: 1b}, {Slot: 7b, id: "minecraft:yellow_concrete", Count: 1b}, {Slot: 8b, id: "minecraft:lime_concrete", Count: 1b}, {Slot: 9b, id: "minecraft:green_concrete", Count: 1b}, {Slot: 10b, id: "minecraft:cyan_concrete", Count: 1b}, {Slot: 11b, id: "minecraft:light_blue_concrete", Count: 1b}, {Slot: 12b, id: "minecraft:blue_concrete", Count: 1b}, {Slot: 13b, id: "minecraft:purple_concrete", Count: 1b}, {Slot: 14b, id: "minecraft:magenta_concrete", Count: 1b}, {Slot: 15b, id: "minecraft:pink_concrete", Count: 1b}], RightUpgrade: "minecraft:diamond_pickaxe"}
 > ```
+>
+> Do note that the above item name is extremely long, so will not fit in your
+> chat window, you will need a command block or computer to run it.
 
 **3. Toggle the modems**
 
@@ -141,7 +140,22 @@ a disk drive (with a disk), and a computer to act as the controller.
 > Otherwise the turtles will not see the disk drive, and will not attempt to
 > boot from it.
 
-**6. Run the setup**
+**6. Install the software on the disk**
+
+```
+wget run https://raw.githubusercontent.com/Fatboychummy-CC/Turmitor/main/installer.lua disk
+```
+
+**7. Edit the disk's startup script**
+
+By default, the startup script will run in vertical mode. To change this,
+uncomment the following line in `disk/startup.lua`:
+
+```lua
+-- turmitor_client.array_style = "horizontal"
+```
+
+**8. Run the setup**
 
 Run the setup program on the controller computer (`initialize.lua`), and follow
 the prompts. This will set up the Turmitor and get it ready to display messages.
