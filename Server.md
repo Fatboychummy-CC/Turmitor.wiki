@@ -195,6 +195,10 @@ program in a pcall and log the error if one occurs:
 ```lua
 -- The above setup code, with logging required
 
+local function your_main_function()
+  -- Your main program/loop here
+end
+
 -- Run your program and listen for errors, pcalled so we can catch the error.
 local ok, err = pcall(function()
   parallel.waitForAny(
