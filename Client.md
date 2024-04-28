@@ -170,10 +170,6 @@ The algorithm for vertical Turmitors is simple, the only rules are as follows:
 
 #### Horizontal Turmitors
 
-> [!WARNING]
-> The algorithm for horizontal Turmitors is not yet implemented, this is just
-> a description of how it will work once it is implemented.
-
 The algorithm for horizontal Turmitors is a bit more complex, as the turtles in
 the center of the array have no concept of up, down, left, or right. Thus, the
 algorithm is as follows:
