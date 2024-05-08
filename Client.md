@@ -47,7 +47,7 @@ and are covered in their own sub-section below.
 
 ```lua
 {
-  ["block_name"] = "color",
+  ["block_name"] = colors.x,
   ...
 }
 ```
@@ -108,8 +108,8 @@ the character the following message:
   data = {
     offset_x = 50,
     offset_y = 46,
-    fg = "white",
-    bg = "black",
+    fg = colors.white,
+    bg = colors.black,
   }
 }
 ```
@@ -192,7 +192,7 @@ algorithm is as follows:
    our position will be `largest_x, largest_y`. The reason this works is due to
    the way the positions will propagate through the array.
 
-### `queue_block(color: string)`
+### `queue_block(color: number)`
 
 Sets the `color_want` value to the color provided, and kickstarts the redraw
 process if it isn't already running.

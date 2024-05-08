@@ -51,8 +51,8 @@ huge lag spikes when a thousand turtles all shut down at once.
 Starts up all turtles in the Turmitor array in batches. Useful for stopping
 huge lag spikes when a thousand turtles all start up at once.
 
-### `TurmitorServer.clear(color: string)`
-- `color`: The color of the turtles to clear (i.e: `"black"`, `"red"`, etc).
+### `TurmitorServer.clear(color: number)`
+- `color`: The color that each turtle should place.
 
 Sends a clear command to all turtles with the given color.
 
@@ -61,7 +61,7 @@ Sends a clear command to all turtles with the given color.
 Sends a reset command to all turtles. The turtles will wipe all their position
 data and shut down. This is useful if you are resizing your Turmitor array.
 
-### `TurmitorServer.set_character(term_x: number, term_y: number, fg: string, bg: string, char: string)`
+### `TurmitorServer.set_character(term_x: number, term_y: number, fg: number, bg: number, char: string)`
 - `term_x`: The x position of the character.
 - `term_y`: The y position of the character.
 - `fg`: The foreground color of the character.
@@ -71,7 +71,7 @@ data and shut down. This is useful if you are resizing your Turmitor array.
 Sends an order to the turtles at the given character position to draw the
 specified character with the specified colors.
 
-### `TurmitorServer.set_pixel(x: number, y: number, color: string)`
+### `TurmitorServer.set_pixel(x: number, y: number, color: number)`
 - `x`: The x position of the pixel.
 - `y`: The y position of the pixel.
 - `color`: The color of the pixel.
