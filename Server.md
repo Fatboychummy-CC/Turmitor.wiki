@@ -109,7 +109,7 @@ controller computer.
 
 Steals all the items from the turtles. This is useful for debugging purposes.
 
-### `TurmitorServer.get_redirect(): table`
+### `TurmitorServer.get_terminal_interface(): table`
 
 Returns a terminal object that can be used with windows or `term.redirect()`.
 
@@ -154,7 +154,7 @@ local TurmitorServer = require "turmitor_server"
 TurmitorServer.set_modem("bottom") -- or whatever side of the controller the modem is on
 
 -- Get the redirect object
-local turm = TurmitorServer.get_redirect()
+local turm = TurmitorServer.get_terminal_interface()
 
 -- Use it however you wish!
 turm.setCursorPos(1, 1)

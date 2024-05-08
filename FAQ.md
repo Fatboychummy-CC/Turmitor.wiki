@@ -6,9 +6,9 @@ Check out the [Setting Up Your Turmitor](Setup) page for a step-by-step guide.
 
 ## How do I run the shell on the Turmitor like in the screenshots?
 
-The server library has a method, `TurmitorServer.get_redirect()`, that returns a
-valid window object. All you need to do is `term.redirect()` to this object, and
-you can run anything on it using `shell.run()`. For example:
+The server library has a method, `TurmitorServer.get_terminal_interface()`, that
+returns a valid window object. All you need to do is `term.redirect()` to this
+object, and you can run anything on it using `shell.run()`. For example:
 
 ```lua
 -- Update the package path so that we can find the libraries required.
@@ -24,7 +24,7 @@ local TurmitorServer = require "turmitor_server"
 TurmitorServer.set_modem("bottom") -- or whatever side of the controller the modem is on
 
 -- Get the redirect object
-local turm = TurmitorServer.get_redirect()
+local turm = TurmitorServer.get_terminal_interface()
 
 -- Enable automatic updating (unlike base windows, Turmitor windows do not
 -- update automatically by default)

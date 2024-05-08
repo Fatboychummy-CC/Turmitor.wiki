@@ -296,7 +296,7 @@ For a really basic example of this, see below:
 local turmitor = require("turmitor_server")
 
 -- Grab the redirect object.
-local redirect = turmitor.get_redirect()
+local redirect = turmitor.get_terminal_interface()
 
 -- Redirect the terminal to the Turmitor
 local old_term = term.redirect(redirect)
