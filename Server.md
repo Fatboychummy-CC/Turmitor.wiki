@@ -111,6 +111,10 @@ Steals all the items from the turtles. This is useful for debugging purposes.
 
 ### `TurmitorServer.get_terminal_interface(): table`
 
+> [!WARNING]
+> Currently, this method is `TurmitorServer.get_redirect()`. This method will be
+> changing name in the next update.
+
 Returns a terminal object that can be used with windows or `term.redirect()`.
 
 This redirect object has all of the same methods as those described in the
@@ -132,6 +136,19 @@ however, it is missing the following methods:
 >
 > It is more efficient to redraw manually, but it is convenient to have it
 > automatically update the screen.
+
+### `TurmitorServer.get_graphical_interface(): table`
+
+> [!WARNING]
+> This method is not yet implemented. It will be implemented in the next update.
+> Because of this, the below methods may not be accurate upon release.
+
+Returns an object that is designed for graphical use. This object has the
+following methods:
+
+- `setPixel(x: number, y: number, color: number): nil`
+- `setPixels(pixels: table): nil`
+- `addSprite(sprite_file: string): Sprite`
 
 ## Developing for Turmitor
 
