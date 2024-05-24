@@ -16,7 +16,7 @@ and are covered in their own sub-section below.
 - `array_style`: The style of array the turtles are in, either `"horizontal"` or
   `"vertical"`.
 - `font`: The font the turtles are using to display characters, loaded from the
-  disk drive. This is a 2-layer table that maps `[z][x]` to a boolean value,
+  disk drive. This is a 2-layer table that maps `[y][x]` to a boolean value,
   where `true` is foreground and `false` is background.
 - `color_map`: The positions within the turtle's inventory each color of block
   should be in.
@@ -62,39 +62,39 @@ the server tells the turtle to draw a pixel.
 ```lua
 {
   x: number,
-  z: number,
+  y: number,
   char_x: number,
-  char_z: number,
+  char_y: number,
   inner_x: number,
-  inner_z: number
+  inner_y: number
 }
 ```
 
-The `position` field is a table that contains the turtle's `x` and `z` location,
-as well as the x and z position of the *character* they are a representative of,
-and the position within that character the turtle is. The `x` and `z` values are
+The `position` field is a table that contains the turtle's `x` and `y` location,
+as well as the x and y position of the *character* they are a representative of,
+and the position within that character the turtle is. The `x` and `y` values are
 1-indexed, while character and inner positions are 0-indexed.
 
-For example, a turtle at position `x: 3, z: 3` would be the turtle representing
-the character at the very top left (0, 0), so the `char_x` and `char_z` values
+For example, a turtle at position `x: 3, y: 3` would be the turtle representing
+the character at the very top left (0, 0), so the `char_x` and `char_y` values
 would be 0. However, within that character, the turtle is at position 3,3, so
-the `inner_x` and `inner_z` values would be 2.
+the `inner_x` and `inner_y` values would be 2.
 
 Similarly, a turtle at position `x: 11, y: 15` would be the turtle representing
 the character diagonal down and to the right of the top left character (since
-the characters are 6x9), so the `char_x` and `char_z` values would be 1, 1. To
-determine the `inner_x` and `inner_z` values, you just subtract one then
-modulo the `x` and `z` values by the size of the characters. In this case, they
+the characters are 6x9), so the `char_x` and `char_y` values would be 1, 1. To
+determine the `inner_x` and `inner_y` values, you just subtract one then
+modulo the `x` and `y` values by the size of the characters. In this case, they
 would be 4, 5.
 
-The `char_x` and `char_z` values are later used to determine the channels used
+The `char_x` and `char_y` values are later used to determine the channels used
 for controlling the turtle, see the [Shared Documentation](Shared) page for more
 information on how those are determined.
 
-The `inner_x` and `inner_z` values are used when the turtles are told to display
+The `inner_x` and `inner_y` values are used when the turtles are told to display
 a character. The server just sends an offset position to the turtle, and the
 turtle "looks" at that offset position, then offsets it again by its `inner_x`
-and `inner_z` values to determine what specific pixel to draw.
+and `inner_y` values to determine what specific pixel to draw.
 
 #### Placement Example
 
@@ -123,29 +123,29 @@ would draw the pixel at position 52,50 of the font.
 
 ## Public Methods
 
-### `set_position(x: number, z: number)`
+### `set_position(x: number, y: number)`
 
 Sets the position of the turtle in the grid. This calculates the `char_x`,
-`char_z`, `inner_x`, and `inner_z` values based on the `x` and `z` values
+`char_y`, `inner_x`, and `inner_y` values based on the `x` and `y` values
 provided, as well as determines the control channel for the turtle based on the
-`char_x` and `char_z` values.
+`char_x` and `char_y` values.
 
 ```lua
 char_x = math.floor((x - 1) / 6)
-char_z = math.floor((z - 1) / 9)
+char_y = math.floor((y - 1) / 9)
 inner_x = (x - 1) % 6
-inner_z = (z - 1) % 9
+inner_y = (y - 1) % 9
 
 control_channel = TurmitorChannels.get_client_channel(
   char_x,
-  char_z
+  char_y
 )
 ```
 
 Note that this method does not actually open or close the channels, it just sets
 the values.
 
-### `get_position(): x: number, z: number`
+### `get_position(): x: number, y: number`
 
 Returns the current position of the turtle in the grid.
 
@@ -162,12 +162,12 @@ The algorithm for vertical Turmitors is simple, the only rules are as follows:
    are at position ?,1. We determine what `x` position we are at by waiting
    until the turtle to our right knows its position, then we are at `x + 1, 1`.
 3. If there is no turtle to the left of us, but there is one above us, then we
-   are at position 1,?. We determine what `z` position we are at by waiting
-   until the turtle above us knows its position, then we are at `1, z + 1`.
+   are at position 1,?. We determine what `y` position we are at by waiting
+   until the turtle above us knows its position, then we are at `1, y + 1`.
 4. If there is a turtle above and to the right of us, then we wait until either
    of the turtles know what position they are at. Then, if the turtle to our
-   right knows its position, we are at `x + 1, z`. If the turtle above us knows
-   its position, we are at `x, z + 1`.
+   right knows its position, we are at `x + 1, y`. If the turtle above us knows
+   its position, we are at `x, y + 1`.
 
 #### Horizontal Turmitors
 
@@ -182,9 +182,9 @@ algorithm is as follows:
    the turtle to the guideblock's left knows its position, then we are at 
    `x + 1, 1`.
 3. If a left guideblock is found, but there is a turtle to its right, then we
-   are at position 1,?. We determine what `z` position we are at by waiting
+   are at position 1,?. We determine what `y` position we are at by waiting
    until the turtle to the right of the guideblock knows its position, then we
-   are at `1, z + 1`.
+   are at `1, y + 1`.
 4. Here is where it gets a bit complicated. If no guideblocks are found, then
    we must wait until any turtle knows its position. From there, we must wait
    until either the turtle to its left or the turtle to its right knows its

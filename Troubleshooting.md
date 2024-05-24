@@ -45,10 +45,10 @@ process. You can then manually set up the problematic turtles by running the
 following command on each problematic turtle:
 
 ```
-disk/set_position.lua x z
+disk/set_position.lua x y
 ```
 
-Where `x` and `z` are the position of the turtle in the array. For example, if
+Where `x` and `y` are the position of the turtle in the array. For example, if
 the turtle should be at position 3,5, you would run:
 
 ```

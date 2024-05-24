@@ -26,7 +26,7 @@ amount of turtles will most likely crash your game before you reach the channel
 limit.
 
 Either side can get the channel used for a specific position by calling
-`TurmitorChannels.get_client_channel(x, z)`. This function will return the
+`TurmitorChannels.get_client_channel(x, y)`. This function will return the
 channel used for the specified position, just note that the position is
 0-indexed instead (as it is mainly meant for internal use).
 

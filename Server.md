@@ -7,7 +7,7 @@ turtles.
 
 Here is a brief explanation of the public fields.
 
-- `array_size`: A table containing the `x` and `z` size of the Turmitor array.
+- `array_size`: A table containing the `x` and `y` size of the Turmitor array.
   This value gets updated when [`TurmitorServer.get_size()`](#get_size) is
   called.
 
