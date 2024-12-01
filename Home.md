@@ -4,7 +4,7 @@ your own Turmitor.
 
 ## What is Turmitor?
 
-Turmitor is a monitor-like structure of turtles that allow you to draw 
+Turmitor is a monitor-like structure of turtles (robots) that allow you to draw 
 computercraft-like text using colored blocks. It probably isn't feasible to
 create in a survival world, but if you manage to do it, it'll definitely be
 something to brag about.
